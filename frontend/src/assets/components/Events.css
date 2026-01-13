@@ -1,0 +1,14 @@
+.events {
+    min-height: 90vh;
+    background-color: #0f172a;
+    color: #f1f5f9;
+    padding: 60px;
+}
+
+.events ul {
+    margin-top: 20px;
+}
+
+.events li {
+    margin: 10px 0;
+}

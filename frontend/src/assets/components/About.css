@@ -1,0 +1,10 @@
+.about {
+    min-height: 90vh;
+    background-color: #020617;
+    color: #e5e7eb;
+    padding: 60px;
+}
+
+.about h2 {
+    color: #38bdf8;
+}
